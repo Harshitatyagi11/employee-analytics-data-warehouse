@@ -1,0 +1,8 @@
+erDiagram
+  DEPARTMENTS ||--o{ EMPLOYEES : contains
+  DEPARTMENTS ||--o{ PROJECTS : owns
+  EMPLOYEES ||--o{ ASSIGNMENTS : assigned
+  PROJECTS ||--o{ ASSIGNMENTS : includes
+  EMPLOYEES ||--o{ REVIEWS : receives
+  PROJECTS o|--o{ REVIEWS : relates_to
+  EMPLOYEES ||--o{ EMPLOYEE_CHANGE_LOG : history
