@@ -3,3 +3,5 @@ numpy>=2.0,<3
 Faker>=25,<40
 mysql-connector-python>=8.3,<10
 python-dotenv>=1,<2
+streamlit>=1.68,<2
+plotly>=7.2,<8
