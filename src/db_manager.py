@@ -65,9 +65,6 @@ class Employee:
         print("Salary:", self.salary)
 
 
-
-
-
 class EmployeeManager:
     def __init__(self):
         self.db = DatabaseConnection()
