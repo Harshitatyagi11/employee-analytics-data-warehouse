@@ -442,14 +442,8 @@ elif page == "Employees":
             )
 
             phone = st.text_input("Phone")
-            gender = st.text_input("Gender")
-
-            has_dob = st.checkbox("Enter Date of Birth")
-
-            date_of_birth = (
-                st.date_input("Date of Birth")
-                if has_dob else None
-            )
+            gender = st.selectbox("Gender", ["Male", "Female"])
+            date_of_birth = st.date_input("Date of Birth", value=None)
 
             submitted = st.form_submit_button("Add Employee")
 
@@ -733,13 +727,7 @@ elif page == "Projects":
             )
 
             start_date = st.date_input("Start Date")
-
-            has_end_date = st.checkbox("Enter Project End Date")
-
-            end_date = (
-                st.date_input("End Date")
-                if has_end_date else None
-            )
+            end_date = st.date_input("End Date", value=None)
 
             submitted = st.form_submit_button("Add Project")
 
@@ -813,17 +801,10 @@ elif page == "Projects":
                 key="update_project_start"
             )
 
-            has_update_end = st.checkbox(
-                "Set End Date",
-                key="has_update_project_end"
-            )
-
-            update_end = (
-                st.date_input(
-                    "New End Date",
-                    key="update_project_end"
-                )
-                if has_update_end else None
+            update_end = st.date_input(
+                "New End Date",
+                value=None,
+                key="update_project_end"
             )
 
             update_submitted = st.form_submit_button("Update Project")
